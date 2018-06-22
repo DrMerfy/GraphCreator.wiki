@@ -7,3 +7,6 @@ GraphCreator is a java library. It runs on JavaFX (development), so in order to 
 
 ## How GraphCreator work?
 The core of the GraphCreator is an SVG path, this path follows the points the user gives. On top of that path sit properties for customizing its appearance. 
+
+## System Design
+![Top level system design](https://ibb.co/e9v8X8)
