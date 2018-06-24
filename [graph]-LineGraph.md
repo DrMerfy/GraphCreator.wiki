@@ -1,0 +1,1 @@
+LineGraph graph is the core of the graph package.
