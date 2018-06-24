@@ -1,0 +1,1 @@
+The package graph is a system that given an input of some two dimensional points it outputs a graph that follows those points. 
